@@ -1,0 +1,5 @@
+SV01,Nguyen Van A,8.5
+SV02,Tran Thi B,6.0
+SV03,Le Van C,4.5
+SV04,Pham Thi D,9.0
+SV05,Do Van E,5.0

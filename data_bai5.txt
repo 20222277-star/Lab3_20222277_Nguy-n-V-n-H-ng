@@ -1,0 +1,3 @@
+python la ngon ngu lap trinh pho bien
+python de hoc va de viet
+du lieu duoc xu ly bang python

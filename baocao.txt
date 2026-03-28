@@ -1,0 +1,5 @@
+BAO CAO THONG KE SINH VIEN
+So luong sinh vien: 5
+Diem trung binh: 6.6
+So sinh vien dat (>=5): 4
+So sinh vien khong dat (<5): 1
